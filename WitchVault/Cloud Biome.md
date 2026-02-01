@@ -1,0 +1,1 @@
+analogous to Noita's Cloudscape but from below it looks like completely normal clouds that move, drift with wind, dissapear, and some even bring weather.  However, if you were to reach them, they are a full biome to explore with enemies, loot, etc.  
